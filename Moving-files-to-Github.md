@@ -1,5 +1,5 @@
 * git add week1
-* git .
+* git add .
 * git commit -m "[]"
 * git push
 
